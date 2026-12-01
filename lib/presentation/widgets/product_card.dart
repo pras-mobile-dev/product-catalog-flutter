@@ -86,8 +86,8 @@ class ProductCard extends StatelessWidget {
                               ? Icons.check_circle_rounded
                               : Icons.cancel_rounded,
                           label: product.isInStock
-                              ? 'Stok ${product.stock}'
-                              : 'Habis',
+                              ? 'Stock ${product.stock}'
+                              : 'Out of stock',
                           color: product.isInStock
                               ? const Color(0xFF17A673)
                               : scheme.error,
