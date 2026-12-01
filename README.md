@@ -1,6 +1,6 @@
 # Product Catalog
 
-Flutter take-home technical test — **Flutter Developer**.
+Flutter take-home technical test for the **Flutter Developer** position.
 
 A catalog app that lists products from a public API, with search, pagination,
 pull to refresh, and full CRUD backed by form validation.
@@ -223,9 +223,9 @@ since there is nothing to preserve.
 
 ### 5. Not implemented
 
-- **Authentication** — not requested by the brief
-- **Offline cache of the catalog** — only CRUD changes are persisted
-- **Image caching** — thumbnails are fetched by `Image.network` on each build
+- **Authentication**: not requested by the brief
+- **Offline cache of the catalog**: only CRUD changes are persisted
+- **Image caching**: thumbnails are fetched by `Image.network` on each build
 
 ---
 
@@ -235,7 +235,7 @@ since there is nothing to preserve.
 
 Two independent guards prevent stale data:
 
-- `_requestId` — a response arriving after a newer request has started is
+- `_requestId`: a response arriving after a newer request has started is
   discarded, so a slow search for `ph` cannot overwrite results for `phone`
 - `loadMore()` ignores failures of a later page rather than clearing the list
 
